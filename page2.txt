@@ -1,0 +1,13 @@
+<html>
+  <body>
+    <head>
+     <link rel="stylesheet" type="text/css" href="styles.css">
+    <h1><p>ME AT DEM DEUTSCHEN VOLKE</p></h1>
+      <ul>
+       <img src="1873619333_3f4403aefb_o.jpg" alt="DEM DEUTSCHEN VOLKE" height="400" width="450">
+       <li> The phrase 'Dem Deustchen Volke means To the German people and is inscribed on the Reichstag building. This phrase wa added to the facade of the building in 1916 which was more than 20 years than the building was completed. Some relevant factors about the place includes of the times of WWII and a signisficance behind it. Furthermore, it was used by the German Government at that time as well as being severly dameged during the time. Since then, the building has been renovated a few times and the latest being in 1994. This also is known as one of berlin's most famous landmarks. Referring back to the renovations, the building's dome and roof terrace has a splendid view for tourists and will be more attracting at night. On top of that, the buildinh is the most famous parliament to be visited in the year and researchers stating that approximately 3 million curious people visit this building every year.
+     </ul>
+   </body>
+</html>    
+    
+      

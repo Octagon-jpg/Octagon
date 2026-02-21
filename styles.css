@@ -1,0 +1,17 @@
+h1{
+    color:red;
+  background-color:navyblue;
+  font-size:30;
+  }
+
+body{
+      color:blue;
+      font-size:22;
+      background-color:yellow;
+      font-family: "Playwrite IN", serif;
+   }
+
+li{
+     font-size:21
+     color:magenta;
+  }   
